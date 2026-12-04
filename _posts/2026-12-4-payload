@@ -5,7 +5,7 @@ tags: [metasploit, msfvenom, meterpreter, lab]
 ---
 
 ## 实验环境
-- Kali：攻击端
+- Kali：攻击端e
 - Windows 虚拟机：被控端
 - 网络：VMware NAT / 仅主机隔离网段
 - 工具：msfvenom、msfconsole（multi/handler）
@@ -59,3 +59,9 @@ payload.exe 的核心是 shellcode，运行后主要涉及：
 -  WSASocketA  创建 socket；
 ​
 - 构造  sockaddr_in ，按 LHOST、LPORT 发起 TCP 连接。
+![](/assets/img/lc1.png)
+![](/assets/img/lc2.png)
+![](/assets/img/lc3.png)
+![](/assets/img/lc4.png)
+![](/assets/img/lc5.png)
+![](/assets/img/lc6.png)
