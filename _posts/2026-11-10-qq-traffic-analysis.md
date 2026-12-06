@@ -58,7 +58,7 @@ JPG固定特征：
 4. 安全提示：本实验仅学习流量分析原理；私自抓包他人通信流量属于违规行为。
 
 ---
-### 截图（对应你assets/img，按需放）
+### 截图
 ![wireshark过滤抓包](/assets/img/qq1.png)
 ![WinHex搜索FFD8FF](/assets/img/QQ4.png)
 ![WinHex置入新文件](/assets/img/qq7.png)
